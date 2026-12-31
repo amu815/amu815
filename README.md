@@ -11,6 +11,32 @@
 [![X: amu_Humano_Dev](https://img.shields.io/badge/-@amu__Humano__Dev-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/amu_Humano_Dev)
 [![Qiita](https://img.shields.io/badge/-Qiita-55C500?style=flat-square&logo=qiita&logoColor=white)](https://qiita.com/Humanophilic_development)
 
+---
+
+## Featured Open Source — Zero-Dependency AI Agent Tooling Suite
+
+A cohesive suite of **100% local, zero-runtime-dependency** CLI & MCP tools covering the full **Claude Code · OpenAI Codex · Antigravity · Cursor** engineering lifecycle:
+
+```text
+ [1. Before Turn 1]     [2. During Turns]       [3. Switch Agents]       [4. Before Merge]
+     ctx-xray      ───▶    mcp-sieve       ───▶    agent-baton      ───▶    diff-radar
+  Audit & Guard          -99.25% MCP Tax        Handoff & Dead-Ends      Risk-Ranked PRs
+                                       ▲
+                              [Reusable Workflows]
+                                   skill-crate
+                         12 Audited Skills + Trigger Evals
+```
+
+| Stage | Repository | Stars | What It Solves | Highlights |
+| :---: | :--- | :---: | :--- | :--- |
+| **1. Before Turn 1** | [**`ctx-xray`**](https://github.com/amu815/ctx-xray) | ![stars](https://img.shields.io/github/stars/amu815/ctx-xray?style=flat-square&color=38bdf8) | X-Ray `AGENTS.md`, `CLAUDE.md`, Skills, Hooks & `.mcp.json` | 19 rules · Decodes hidden Unicode Tags (`U+E0000+`) · Drift detector · HTML flamebar · MCP |
+| **2. During Turns** | [**`mcp-sieve`**](https://github.com/amu815/mcp-sieve) | ![stars](https://img.shields.io/github/stars/amu815/mcp-sieve?style=flat-square&color=10b981) | Lazy-loading stdio MCP gateway & runtime firewall | **45,411 → 342 tokens (-99.25%)** · 0.56ms BM25 · Secret scrubber · Spill-to-file |
+| **3. Between Agents** | [**`agent-baton`**](https://github.com/amu815/agent-baton) | ![stars](https://img.shields.io/github/stars/amu815/agent-baton?style=flat-square&color=8b5cf6) | Switch Claude ↔ Codex ↔ Antigravity mid-task | **-97.2%** token compression · Preserves dead-ends · SHA-256 & live Git drift check |
+| **4. Before Merge** | [**`diff-radar`**](https://github.com/amu815/diff-radar) | ![stars](https://img.shields.io/github/stars/amu815/diff-radar?style=flat-square&color=f43f5e) | Review 20-file AI diffs by risk, not alphabet | 20 risk & AI-slop rules · Catches dropped tests & truncation slop · Offline HTML viewer |
+| **Skills Library** | [**`skill-crate`**](https://github.com/amu815/skill-crate) | ![stars](https://img.shields.io/github/stars/amu815/skill-crate?style=flat-square&color=f59e0b) | Audited, token-budgeted cross-agent `SKILL.md` library | 12 anti-slop skills (~557 body tok) · 100% Trigger F1 · Security linter · `good first issue` PRs welcome |
+
+> All five tools share the same engineering philosophy: **0 runtime dependencies** (`node:*` built-ins only), **100% offline & local**, **strict TypeScript**, **NDJSON stdio MCP servers**, and **MIT licensed**. Contributions & `good first issue` PRs are warmly welcomed!
+
 ## Stats
 
 <div align="center">
